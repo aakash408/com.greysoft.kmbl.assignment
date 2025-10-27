@@ -1,0 +1,13 @@
+{
+  "environment": {
+    "QA": {
+      "url": "https://automationexercise.com"
+    },
+    "DEV": {
+      "url": "https://automationexercise.com"
+    },
+    "PROD": {
+      "url": "https://automationexercise.com"
+    }
+  }
+}

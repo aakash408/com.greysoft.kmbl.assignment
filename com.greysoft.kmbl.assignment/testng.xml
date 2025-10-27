@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Automation Suite">
+	<listeners>
+		<listener class-name="com.ui.listeners.ExtentTestListener" />
+		<!-- You can add more listeners here if needed -->
+		<!-- <listener class-name="com.ui.listeners.AnotherListener" /> -->
+	</listeners>
+
+	<test name="Login Tests">
+		<classes>
+			<class name="com.tests.LoginTest" />
+		</classes>
+	</test>
+</suite>

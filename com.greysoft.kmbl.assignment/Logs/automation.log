@@ -1,0 +1,85 @@
+2025-10-27 13:35:39 []main] INFO com.tests.LoginTest Starting setup for test method 
+2025-10-27 13:35:42 []main] INFO com.ui.pages.HomePage Navigating to base URL 
+2025-10-27 13:35:42 []main] INFO com.ui.pages.HomePage Base URL: https://automationexercise.com 
+2025-10-27 13:35:45 []main] INFO com.ui.pages.HomePage Maximizing browser window 
+2025-10-27 13:35:45 []main] INFO com.ui.pages.HomePage Home Page loaded successfully 
+2025-10-27 13:35:45 []main] INFO com.tests.LoginTest Browser launched and Home Page initialized 
+2025-10-27 13:35:45 []main] INFO com.ui.pages.HomePage Clicking on Sign In link to navigate to Login Page 
+2025-10-27 13:35:46 []main] INFO com.ui.pages.HomePage Navigated to Login Page 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Initializing LoginPage 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Username from properties: aakash408408@gmail.com 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Password from properties: Omsai@0408 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest LoginPage initialized successfully 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Navigated to Login Page 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Setup completed, navigated to Login Page 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Starting test: testInvalidLogin 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Test started: testInvalidLogin 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Executing testInvalidLogin with invalid credentials 
+2025-10-27 13:35:46 []main] INFO com.tests.LoginTest Attempting login with email: aakash408408@gmail.com 
+2025-10-27 13:35:49 []main] INFO com.tests.LoginTest Login attempted with invalid credentials, verifying error message 
+2025-10-27 13:35:49 []main] INFO com.ui.pages.MyAccountPage Checking if user is logged in by verifying visibility of user profile element 
+2025-10-27 13:35:49 []main] INFO com.ui.pages.MyAccountPage Waiting for user profile element to be visible 
+2025-10-27 13:35:59 []main] ERROR com.tests.LoginTest Test failed: testInvalidLogin - java.lang.AssertionError: Your email or password is incorrect || error.length() > 0Error message should be displayed for invalid login expected [true] but found [false] 
+2025-10-27 13:36:01 []main] INFO com.tests.LoginTest Capturing screenshot for failed test: testInvalidLogin 
+2025-10-27 13:36:01 []main] INFO com.tests.LoginTest Starting setup for test method 
+2025-10-27 13:36:04 []main] INFO com.ui.pages.HomePage Navigating to base URL 
+2025-10-27 13:36:04 []main] INFO com.ui.pages.HomePage Base URL: https://automationexercise.com 
+2025-10-27 13:36:09 []main] INFO com.ui.pages.HomePage Maximizing browser window 
+2025-10-27 13:36:10 []main] INFO com.ui.pages.HomePage Home Page loaded successfully 
+2025-10-27 13:36:10 []main] INFO com.tests.LoginTest Browser launched and Home Page initialized 
+2025-10-27 13:36:10 []main] INFO com.ui.pages.HomePage Clicking on Sign In link to navigate to Login Page 
+2025-10-27 13:36:11 []main] INFO com.ui.pages.HomePage Navigated to Login Page 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Initializing LoginPage 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Username from properties: aakash408408@gmail.com 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Password from properties: Omsai@0408 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest LoginPage initialized successfully 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Navigated to Login Page 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Setup completed, navigated to Login Page 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Starting test: testLogout 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Test started: testLogout 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Executing testLogout 
+2025-10-27 13:36:11 []main] INFO com.tests.LoginTest Attempting login with email: aakash408408@gmail.com 
+2025-10-27 13:36:18 []main] INFO com.tests.LoginTest Login successful, proceeding to logout 
+2025-10-27 13:36:18 []main] INFO com.ui.pages.MyAccountPage Checking if user is logged in by verifying visibility of user profile element 
+2025-10-27 13:36:18 []main] INFO com.ui.pages.MyAccountPage Waiting for user profile element to be visible 
+2025-10-27 13:36:18 []main] INFO com.ui.pages.MyAccountPage User profile element is visible, user is logged in 
+2025-10-27 13:36:18 []main] INFO com.tests.LoginTest User is logged in, performing logout 
+2025-10-27 13:36:18 []main] INFO com.ui.pages.MyAccountPage Logging out the user by clicking on Logout button 
+2025-10-27 13:36:20 []main] INFO com.ui.pages.MyAccountPage User logged out successfully 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest Logout performed, verifying redirection to login page 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest User successfully logged out and redirected to login page 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest Test passed: testLogout 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest Capturing screenshot for passed test: testLogout 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest Screenshot captured for passed test: testLogout 
+2025-10-27 13:36:20 []main] INFO com.tests.LoginTest Starting setup for test method 
+2025-10-27 13:36:23 []main] INFO com.ui.pages.HomePage Navigating to base URL 
+2025-10-27 13:36:23 []main] INFO com.ui.pages.HomePage Base URL: https://automationexercise.com 
+2025-10-27 13:36:24 []main] INFO com.ui.pages.HomePage Maximizing browser window 
+2025-10-27 13:36:26 []main] INFO com.ui.pages.HomePage Home Page loaded successfully 
+2025-10-27 13:36:26 []main] INFO com.tests.LoginTest Browser launched and Home Page initialized 
+2025-10-27 13:36:26 []main] INFO com.ui.pages.HomePage Clicking on Sign In link to navigate to Login Page 
+2025-10-27 13:36:28 []main] INFO com.ui.pages.HomePage Navigated to Login Page 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Initializing LoginPage 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Username from properties: aakash408408@gmail.com 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Password from properties: Omsai@0408 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest LoginPage initialized successfully 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Navigated to Login Page 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Setup completed, navigated to Login Page 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Starting test: testValidLogin 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Test started: testValidLogin 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Executing testValidLogin with valid credentials 
+2025-10-27 13:36:28 []main] INFO com.tests.LoginTest Attempting login with email: aakash408408@gmail.com 
+2025-10-27 13:36:33 []main] INFO com.ui.pages.MyAccountPage Checking if user is logged in by verifying visibility of user profile element 
+2025-10-27 13:36:33 []main] INFO com.ui.pages.MyAccountPage Waiting for user profile element to be visible 
+2025-10-27 13:36:33 []main] INFO com.ui.pages.MyAccountPage User profile element is visible, user is logged in 
+2025-10-27 13:36:33 []main] INFO com.tests.LoginTest User logged in successfully, proceeding to logout 
+2025-10-27 13:36:33 []main] INFO com.ui.pages.MyAccountPage Logging out the user by clicking on Logout button 
+2025-10-27 13:36:34 []main] INFO com.ui.pages.MyAccountPage User logged out successfully 
+2025-10-27 13:36:34 []main] INFO com.tests.LoginTest User logged out successfully 
+2025-10-27 13:36:34 []main] INFO com.tests.LoginTest Test passed: testValidLogin 
+2025-10-27 13:36:34 []main] INFO com.tests.LoginTest Capturing screenshot for passed test: testValidLogin 
+2025-10-27 13:36:34 []main] INFO com.tests.LoginTest Screenshot captured for passed test: testValidLogin 
+2025-10-27 13:36:34 []main] INFO com.tests.LoginTest Tearing down the test setup, closing browser 
+2025-10-27 13:36:35 []main] INFO com.tests.LoginTest Browser closed successfully 
+2025-10-27 13:36:35 []main] INFO com.tests.LoginTest Finishing test context: Default test 
+2025-10-27 13:36:35 []main] INFO com.tests.LoginTest Extent report flushed for test context: Default test 
